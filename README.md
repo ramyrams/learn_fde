@@ -1,3 +1,8 @@
+
+
+https://github.com/priyankavergadia/fde-cookbook
+
+
 # learn_fde
 
 * [Design an AI Assistant for 8,000 Field Technicians | AI System Design & FDE Interview, Day 1](https://x.com/pvergadia/status/2128384421543723501)
